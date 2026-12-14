@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Wild Serpent",
+  "short_name": "Serpent",
+  "description": "A cute, smooth, full-screen snake game with themes, skins, sound and a joystick.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#2f6b2a",
+  "theme_color": "#2f6b2a",
+  "lang": "en",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

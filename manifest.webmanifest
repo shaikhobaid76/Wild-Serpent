@@ -1,7 +1,7 @@
 {
   "id": "./",
   "name": "Wild Serpent",
-  "short_name": "Serpent",
+  "short_name": "Wild Serpent",
   "description": "A cute, smooth, full-screen snake game with themes, skins, sound and a joystick.",
   "start_url": "./index.html",
   "scope": "./",
